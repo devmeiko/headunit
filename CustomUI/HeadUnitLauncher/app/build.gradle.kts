@@ -17,6 +17,13 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    // ✅ phone vs aaos
+    flavorDimensions += "formfactor"
+    productFlavors {
+        create("phone") { dimension = "formfactor" }
+        create("aaos")  { dimension = "formfactor" }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false
